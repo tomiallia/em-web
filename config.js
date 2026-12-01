@@ -1,7 +1,7 @@
-// CONFIGURACIÓN EDITABLE: cambiá false por true cuando tengas las fotos nuevas.
+// Activar cuando estén listas las fotos del local.
 const CONFIG = {
-  nuestroEspacio: { enabled: false }
+  nuestroEspacio: { enabled: false },
 };
-document.querySelectorAll('[data-feature="nuestroEspacio"]').forEach(seccion => {
+document.querySelectorAll('[data-feature="nuestroEspacio"]').forEach((seccion) => {
   seccion.hidden = !CONFIG.nuestroEspacio.enabled;
 });

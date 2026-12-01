@@ -1,0 +1,21 @@
+EM | Eliana Medero - Depilacion y Cejas
+
+Entrega con código limpio y firma de Talo Studio.
+
+Para actualizar la web existente, reemplazá:
+- index.html
+- styles.css
+- script.js
+- config.js
+Y agregá assets/talo-crema.png.
+
+La carpeta también contiene todas las imágenes para una instalación completa. Conserva la vista previa del enlace, los contactos y la sección Nuestro espacio desactivada.
+
+Textos y enlaces: index.html.
+Colores y presentación: styles.css.
+Animación de portada: script.js.
+Mostrar fotos del local: config.js > nuestroEspacio.enabled = true.
+
+La firma Diseño y desarrollo web enlaza a https://talostudio.ar/ desde el logo original de Talo Studio.
+
+Para publicar desde Git, reemplazá estos archivos en el repositorio conectado a Cloudflare. No se ha publicado ni modificado el repositorio desde esta entrega.
